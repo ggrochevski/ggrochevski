@@ -1,6 +1,6 @@
 # Hi, I'm Guilherme 
 
-**IAM & Identity Security | B.S. Information Technology, Cybersecurity **
+**IAM & Identity Security | B.S. Information Technology, Cybersecurity**
 
 I build and document hands-on identity and security labs that simulate real enterprise environments — from on-prem Active Directory to hybrid Microsoft Entra ID deployments. I'm pursuing IAM Analyst and IT roles where I can help organizations design, manage, and secure identity infrastructure.
 
