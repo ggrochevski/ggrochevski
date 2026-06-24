@@ -1,6 +1,6 @@
-# Hi, I'm Guilherme  
+# Hi, I'm Guilherme 
 
-**IAM & Identity Security | B.S. Information Technology, Cybersecurity · Fisher College '26**
+**IAM & Identity Security | B.S. Information Technology, Cybersecurity **
 
 I build and document hands-on identity and security labs that simulate real enterprise environments — from on-prem Active Directory to hybrid Microsoft Entra ID deployments. I'm pursuing IAM Analyst and IT roles where I can help organizations design, manage, and secure identity infrastructure.
 
@@ -32,6 +32,10 @@ I build and document hands-on identity and security labs that simulate real ente
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logo=elasticsearch&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-CC0000?style=flat&logoColor=white)
+![BloodHound](https://img.shields.io/badge/BloodHound-CC0000?style=flat&logoColor=white)
+![CrackMapExec](https://img.shields.io/badge/CrackMapExec-333333?style=flat&logoColor=white)
+![Impacket](https://img.shields.io/badge/Impacket-4B0082?style=flat&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 
 **Scripting & Administration**
 
@@ -51,15 +55,15 @@ I build and document hands-on identity and security labs that simulate real ente
 
 ### 🔷 [Hybrid IAM Lab — Active Directory + Microsoft Entra ID](https://github.com/ggrochevski/IAM-Hybrid-Identity-Lab)
 
-Enterprise-style hybrid identity environment built from scratch using Windows Server 2019 and Microsoft Entra ID.
+Enterprise-style hybrid identity environment built from scratch — then analyzed for identity-based security risks using BloodHound and validated end-to-end.
 
 - On-prem AD DS with custom OU structure, AGDLP authorization model, and Kerberos authentication
 - Hybrid identity sync via **Entra Connect Sync** — AD as source of truth
 - **Conditional Access** policies enforcing MFA, device trust, and risk-based controls
-- Hybrid Azure AD join validation with `dsregcmd` and Zero Trust access enforcement
-- 8 documented phases covering architecture, troubleshooting, and access validation
+- **BloodHound** identified a privilege escalation path from standard user → Domain Admin via misconfigured delegated permissions (`GenericWrite` / `ForceChangePassword`)
+- Attack path validated with **CrackMapExec** (auth) and **Impacket secretsdump** (credential access)
 
-`Active Directory` `Microsoft Entra ID` `Entra Connect` `Conditional Access` `Windows Server 2019` `PowerShell` `RBAC` `Zero Trust`
+`Active Directory` `Microsoft Entra ID` `Entra Connect` `Conditional Access` `BloodHound` `CrackMapExec` `Impacket` `PowerShell` `RBAC` `Zero Trust`
 
 ---
 
@@ -80,7 +84,7 @@ Functional SOC detection lab monitoring a Windows 11 endpoint with Wazuh SIEM.
 
 | Cert | Status |
 |---|---|
-| Microsoft SC-900 (Security Fundamentals) | ✅ Completed |
+| Microsoft SC-900 (Security Fundamentals) | 🔄 In Progress |
 | Microsoft SC-300 (Identity Administrator) | 🔄 In Progress |
 
 ---
