@@ -2,8 +2,6 @@
 
 **IAM & Identity Security | B.S. Information Technology, Cybersecurity**
 
-I build and document hands-on identity and security labs that simulate real enterprise environments — from on-prem Active Directory to hybrid Microsoft Entra ID deployments. I'm pursuing IAM Analyst and IT roles where I can help organizations design, manage, and secure identity infrastructure.
-
 📍 Boston, MA &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/guilherme-siqueira-3ab822ba/) &nbsp;|&nbsp; 
 
 ---
@@ -84,15 +82,7 @@ Functional SOC detection lab monitoring a Windows 11 endpoint with Wazuh SIEM.
 
 | Cert | Status |
 |---|---|
-| Microsoft SC-900 (Security Fundamentals) | 🔄 In Progress |
+| Microsoft SC-900 (Security Fundamentals) | done |
 | Microsoft SC-300 (Identity Administrator) | 🔄 In Progress |
 
 ---
-
-## 💼 Experience Highlights
-
-- **IT Intern — Massachusetts State Treasurer's Office** · ServiceNow/ManageEngine ticketing (~200 tickets/month), OneDrive migration for 110+ staff, Duo MFA administration for 900+ campus users, VPN upgrades
-- **IT Helpdesk — Hastings College** · 80+ endpoint deployments, hardware/software support, documentation
-
----
-
