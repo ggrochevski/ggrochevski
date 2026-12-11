@@ -82,6 +82,4 @@ PowerShell + Microsoft Graph tool that processes joiner, mover and leaver events
 <p align="center">
   <a href="https://www.linkedin.com/in/guilherme-siqueira7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0078D4?style=for-the-badge"></a>
   <a href="mailto:guilhermesiqueira2@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge"></a>
-  <br>
-  <sub>All projects are lab environments built for learning and demonstration.</sub>
 </p>
