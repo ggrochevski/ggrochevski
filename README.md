@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  IT Service Desk professional moving into Identity and Access Management.<br>
-  B.S. IT, Cybersecurity (Fisher College, 2026) · SC-900 · Bilingual Portuguese / English · building toward IAM Engineering and Cloud Security.
+  IT professional moving into Identity and Access Management.<br>
+  B.S. IT, Cybersecurity · SC-900 · Bilingual Portuguese / English · building toward IAM Engineering and Cloud Security.
 </p>
 
 <br>
@@ -24,7 +24,7 @@
 ## Current focus
 
 - **JML automation in Entra ID:** joiner, mover and leaver processing with PowerShell and Microsoft Graph
-- **SC-300 preparation:** Identity and Access Administrator, exam target January 2027
+- **SC-300 preparation:** Identity and Access Administrator
 - **Zero Trust access:** Conditional Access policies and Privileged Identity Management (PIM)
 
 <br>
@@ -72,7 +72,7 @@ PowerShell + Microsoft Graph tool that processes joiner, mover and leaver events
 | Certification | Issuer | Status |
 |---|---|---|
 | SC-900 · Security, Compliance, and Identity Fundamentals | Microsoft | ✅ Certified |
-| SC-300 · Identity and Access Administrator | Microsoft | 🔄 In preparation (exam target Jan 2027) |
+| SC-300 · Identity and Access Administrator | Microsoft | 🔄 In preparation |
 | AZ-104 · Azure Administrator | Microsoft | 📅 Planned |
 
 <br>
