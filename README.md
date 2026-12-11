@@ -1,88 +1,85 @@
-# Hi, I'm Guilherme 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:0D1117,50:0078D4,100:0D1117">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:FFFFFF,50:0078D4,100:FFFFFF">
+  <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:FFFFFF,50:0078D4,100:FFFFFF">
+</picture>
 
-**IAM & Identity Security | B.S. Information Technology, Cybersecurity**
+<h1 align="center">Guilherme Siqueira</h1>
 
-📍 Boston, MA &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/guilherme-siqueira-3ab822ba/) &nbsp;|&nbsp; 
+<p align="center"><b>IAM &amp; Identity Security | Microsoft Entra ID | Zero Trust</b></p>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-siqueira7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0078D4?style=flat-square"></a>
+  <a href="mailto:guilhermesiqueira2@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=flat-square"></a>
+  <img alt="Cambridge, MA" src="https://img.shields.io/badge/Cambridge%2C%20MA-30363D?style=flat-square">
+</p>
 
-## 🔐 Focus Areas
+<p align="center">
+  IT Service Desk professional moving into Identity and Access Management.<br>
+  B.S. IT, Cybersecurity (Fisher College, 2026) · SC-900 · Bilingual Portuguese / English · building toward IAM Engineering and Cloud Security.
+</p>
 
-- Identity & Access Management (IAM) — Active Directory, Microsoft Entra ID, AGDLP, RBAC
-- Hybrid Identity — Entra Connect Sync, Conditional Access, Zero Trust
-- Endpoint Security & SIEM — Wazuh, Windows Security Event Logs, MITRE ATT&CK
-- IT Support & Administration — ServiceNow, Endpoint Central, JAMF, Duo MFA, PowerShell
+<br>
 
----
+## Current focus
 
-## 🛠️ Tech Stack
+- **JML automation in Entra ID:** joiner, mover and leaver processing with PowerShell and Microsoft Graph
+- **SC-300 preparation:** Identity and Access Administrator, exam target January 2027
+- **Zero Trust access:** Conditional Access policies and Privileged Identity Management (PIM)
 
-**Identity & Directory**
+<br>
 
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat&logo=microsoft&logoColor=white)
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Azure AD](https://img.shields.io/badge/Azure%20AD-0089D6?style=flat&logo=microsoftazure&logoColor=white)
-![Kerberos](https://img.shields.io/badge/Kerberos-003366?style=flat&logoColor=white)
-![Duo MFA](https://img.shields.io/badge/Duo%20MFA-6DB33F?style=flat&logoColor=white)
+## Featured project
 
-**SIEM & Security**
+### [entra-jml-automation](https://github.com/ggrochevski/entra-jml-automation) &nbsp; ![In Progress](https://img.shields.io/badge/In%20Progress-0078D4?style=flat-square)
 
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat&logo=elasticsearch&logoColor=white)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat&logo=opensearch&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-CC0000?style=flat&logoColor=white)
-![BloodHound](https://img.shields.io/badge/BloodHound-CC0000?style=flat&logoColor=white)
-![CrackMapExec](https://img.shields.io/badge/CrackMapExec-333333?style=flat&logoColor=white)
-![Impacket](https://img.shields.io/badge/Impacket-4B0082?style=flat&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+PowerShell + Microsoft Graph tool for joiner, mover and leaver (JML) processing in Microsoft Entra ID from an HR CSV feed. Lab tenant only.
 
-**Scripting & Administration**
+- **Designed to work from desired state:** each HR row plus a department access map defines what a user should have; the tool compares that with Entra and changes only what differs
+- **Designed for group-based access and licensing:** department, app and license groups assigned from a single access map
+- **Designed with a safe leaver flow:** disable the account, revoke sessions, remove access groups, keep the user object for audit
+- **Designed with guardrails:** app-only certificate auth, input validation, a protected-account skip list, and a JSON run log with no passwords as audit evidence
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows%20Server%202019-0078D6?style=flat&logo=windows&logoColor=white)
+[Progress and build notes in the repo →](https://github.com/ggrochevski/entra-jml-automation)
 
-**ITSM & Endpoint Management**
+<br>
 
-![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat&logo=servicenow&logoColor=black)
-![JAMF](https://img.shields.io/badge/JAMF-FC4C02?style=flat&logo=jamf&logoColor=white)
-![ManageEngine](https://img.shields.io/badge/ManageEngine-E8252A?style=flat&logoColor=white)
+## Roadmap
 
----
+| Project | What it shows | Status |
+|---|---|---|
+| Zero Trust Baseline | Conditional Access policy baseline and just-in-time admin roles with PIM | Soon |
+| Okta ↔ Entra + SCIM | Federation between identity providers and automated SCIM provisioning | Soon |
+| Non-Human Identity Governance | Ownership, permissions and credential hygiene for service principals and app registrations | Soon |
+| Access-Review Copilot | AI agent that helps reviewers spot stale or excessive access | Soon |
+| Secure MCP Gateway | Governing AI agent access to apps with Okta Cross App Access | Soon |
 
-## 📁 Featured Projects
+<br>
 
-### 🔷 [Hybrid IAM Lab — Active Directory + Microsoft Entra ID](https://github.com/ggrochevski/IAM-Hybrid-Identity-Lab)
+## Tech stack
 
-Enterprise-style hybrid identity environment built from scratch — then analyzed for identity-based security risks using BloodHound and validated end-to-end.
-
-- On-prem AD DS with custom OU structure, AGDLP authorization model, and Kerberos authentication
-- Hybrid identity sync via **Entra Connect Sync** — AD as source of truth
-- **Conditional Access** policies enforcing MFA, device trust, and risk-based controls
-- **BloodHound** identified a privilege escalation path from standard user → Domain Admin via misconfigured delegated permissions (`GenericWrite` / `ForceChangePassword`)
-- Attack path validated with **CrackMapExec** (auth) and **Impacket secretsdump** (credential access)
-
-`Active Directory` `Microsoft Entra ID` `Entra Connect` `Conditional Access` `BloodHound` `CrackMapExec` `Impacket` `PowerShell` `RBAC` `Zero Trust`
-
----
-
-### 🔶 [SIEM Detection Lab — Wazuh](https://github.com/ggrochevski/Siem-Detection-Lab-Wazuh)
-
-Functional SOC detection lab monitoring a Windows 11 endpoint with Wazuh SIEM.
-
-- Collected and correlated Windows Security Event IDs: **4624, 4625, 4688**
-- Detected brute-force authentication pattern followed by PowerShell execution
-- Mapped findings to **MITRE ATT&CK**: T1110 (Brute Force), T1059.001 (PowerShell)
-- Investigated using OpenSearch Dashboards with parent-child process analysis
-
-`Wazuh` `OpenSearch` `Windows Event Logs` `MITRE ATT&CK` `PowerShell` `SIEM`
-
----
-
-## 🎓 Certifications
-
-| Cert | Status |
+| | |
 |---|---|
-| Microsoft SC-900 (Security Fundamentals) | done |
-| Microsoft SC-300 (Identity Administrator) | 🔄 In Progress |
+| **Identity** | ![Entra ID](https://img.shields.io/badge/Entra%20ID-30363D?style=flat-square) ![Active Directory](https://img.shields.io/badge/Active%20Directory-30363D?style=flat-square) |
+| **Automation** | ![PowerShell](https://img.shields.io/badge/PowerShell-30363D?style=flat-square) ![Microsoft Graph](https://img.shields.io/badge/Microsoft%20Graph-30363D?style=flat-square) |
+| **Platform** | ![Azure](https://img.shields.io/badge/Azure-30363D?style=flat-square) ![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-30363D?style=flat-square) ![Windows Server](https://img.shields.io/badge/Windows%20Server-30363D?style=flat-square) |
+| **ITSM** | ![ServiceNow](https://img.shields.io/badge/ServiceNow-30363D?style=flat-square) |
 
----
+<br>
+
+## Certifications
+
+| Certification | Status |
+|---|---|
+| SC-900 · Microsoft Security, Compliance, and Identity Fundamentals | ✅ Certified |
+| SC-300 · Microsoft Identity and Access Administrator | 🔄 In preparation (exam target Jan 2027) |
+| AZ-104 · Microsoft Azure Administrator | 📅 Planned |
+
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/guilherme-siqueira7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0078D4?style=flat-square"></a>
+  <a href="mailto:guilhermesiqueira2@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=flat-square"></a>
+  <br>
+  <sub>All projects are lab environments built for learning and demonstration.</sub>
+</p>
